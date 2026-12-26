@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.calendar {
+    background: white;
+    width: 750px;
+    max-width: 100%;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #243b55;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+button {
+    background: #0984e3;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+button:hover {
+    background: #0652a5;
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.days, .dates {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+}
+
+.days div {
+    text-align: center;
+    font-weight: bold;
+    padding: 10px 0;
+    background: #dfe6e9;
+    border-radius: 8px;
+}
+
+.date {
+    background: #f1f2f6;
+    border-radius: 10px;
+    min-height: 75px;
+    text-align: center;
+    padding: 10px 2px;
+}
+
+.number {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.jawa {
+    font-size: 11px;
+    color: #555;
+    margin-top: 5px;
+}
+
+.red {
+    color: #e00000;
+}
+
+.national {
+    background: #ffe0e0;
+    color: #d00000;
+}
+
+.cuti {
+    background: #fff0cc;
+    color: #c16b00;
+}
+
+.today {
+    outline: 3px solid #0984e3;
+}
+
+.legend {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 13px;
+}
+
+.dot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.redDot { background: red; }
+.orangeDot { background: orange; }
+.blueDot { background: #0984e3; }
+
+#holidays {
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+@media (max-width: 500px) {
+    .calendar { padding: 10px; }
+    .date { min-height: 60px; }
+    .number { font-size: 18px; }
+    .jawa { font-size: 9px; }
+    .days, .dates { gap: 3px; }
+}

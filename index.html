@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalender 2027</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calendar">
+        <h1>📅 Kalender 2027</h1>
+
+        <div class="navigation">
+            <button onclick="prevMonth()">❮</button>
+            <h2 id="monthYear"></h2>
+            <button onclick="nextMonth()">❯</button>
+        </div>
+
+        <div class="days">
+            <div class="red">Min</div>
+            <div>Sen</div>
+            <div>Sel</div>
+            <div>Rab</div>
+            <div>Kam</div>
+            <div>Jum</div>
+            <div>Sab</div>
+        </div>
+
+        <div id="dates" class="dates"></div>
+
+        <div class="legend">
+            <p><span class="dot redDot"></span> Libur Nasional</p>
+            <p><span class="dot orangeDot"></span> Cuti Bersama</p>
+            <p><span class="dot blueDot"></span> Hari Ini</p>
+        </div>
+
+        <h3>Keterangan Hari Libur</h3>
+        <div id="holidays"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
